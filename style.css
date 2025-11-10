@@ -1,0 +1,23 @@
+html {
+  height: 100%;
+  width: 100%;
+  background-color: #011d57;
+}
+body{
+  background-color: #fefcdd;
+  }
+h1 {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+   color:blue;
+  }
+h2 {
+  font-family: cursive;
+   color:green;
+  }
+hr {
+   border: 1cap solid #011d57;
+  }
+div {
+   border: 1cap solid #011d57;
+   
+  }
